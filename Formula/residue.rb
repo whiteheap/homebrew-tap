@@ -6,23 +6,23 @@ class Residue < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.14/residue-v0.0.14-aarch64-apple-darwin.tar.gz"
-      sha256 "08736d184a9329943a7714cd669f6bf5df74d93e084aa482a39a3feffe1ba12d"
+      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.16/residue-v0.0.16-aarch64-apple-darwin.tar.gz"
+      sha256 "ab2249349e24396d5a98ed2f6ba3043afc8caec9060527c58421f59c89fed46c"
     end
     on_intel do
-      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.14/residue-v0.0.14-x86_64-apple-darwin.tar.gz"
-      sha256 "4ad48c13318f3f90f4b7796fc9d45170c572a47b9663314453e2f0772978f5b2"
+      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.16/residue-v0.0.16-x86_64-apple-darwin.tar.gz"
+      sha256 "89aeb602bed629fd9c4898ece168d6d88ad5026acef85b35ca1b30a1668839b0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.14/residue-v0.0.14-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3ba9f7e06e25ed401278dba7093f986bda41d01f99fbf049d0cd8dee11c67ec3"
+      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.16/residue-v0.0.16-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "592f043b0159600adbc7be026f2b77e2c346054838cbd08d79dca28f2b192ce1"
     end
     on_intel do
-      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.14/residue-v0.0.14-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "000ac9af912e09be6e3ba8eca71ee4c8343b26e46e01873b2e0b6e243ead612b"
+      url "https://github.com/whiteheap/residue-cli/releases/download/v0.0.16/residue-v0.0.16-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6b47b16bbfb5517a15219a2117564645d92f3ece663e346d0bd6ffacc158ae2c"
     end
   end
 
